@@ -1,0 +1,54 @@
+{
+  "dataset": "MovieLens 100K",
+  "n_ratings": 100000,
+  "n_users": 943,
+  "n_items": 1682,
+  "split": {
+    "train": 69572,
+    "validation": 14973,
+    "test": 15455
+  },
+  "positive_rating_threshold": 4,
+  "selection_metric": "validation NDCG@10",
+  "selected_model": "item_cf",
+  "validation": {
+    "popularity": {
+      "users_evaluated": 896,
+      "recall_at_10": 0.065419,
+      "ndcg_at_10": 0.072506,
+      "catalog_coverage_at_10": 0.042567
+    },
+    "item_cf": {
+      "users_evaluated": 896,
+      "recall_at_10": 0.1474,
+      "ndcg_at_10": 0.143705,
+      "catalog_coverage_at_10": 0.147395
+    },
+    "svd_64": {
+      "users_evaluated": 896,
+      "recall_at_10": 0.143572,
+      "ndcg_at_10": 0.129019,
+      "catalog_coverage_at_10": 0.288437
+    }
+  },
+  "test": {
+    "popularity": {
+      "users_evaluated": 894,
+      "recall_at_10": 0.074776,
+      "ndcg_at_10": 0.087092,
+      "catalog_coverage_at_10": 0.048645
+    },
+    "item_cf": {
+      "users_evaluated": 894,
+      "recall_at_10": 0.129869,
+      "ndcg_at_10": 0.141125,
+      "catalog_coverage_at_10": 0.132389
+    },
+    "svd_64": {
+      "users_evaluated": 894,
+      "recall_at_10": 0.133016,
+      "ndcg_at_10": 0.132452,
+      "catalog_coverage_at_10": 0.294951
+    }
+  }
+}
